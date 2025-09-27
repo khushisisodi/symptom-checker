@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Symptom Checker</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1>🏥 Symptom Checker</h1>
+    <p>Enter your symptoms below and get suggestions:</p>
+
+    <div class="input-box">
+      <input type="text" id="symptoms" placeholder="e.g. fever, cough, headache">
+      <button onclick="checkSymptoms()">Check</button>
+    </div>
+
+    <div class="results" id="results">
+      <h3>💡 Suggestions:</h3>
+      <ul id="suggestionsList"></ul>
+    </div>
+  </div>
+
+  <footer>
+    <p>⚕️ This is a simple prototype (not a substitute for medical advice)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
